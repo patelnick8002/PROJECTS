@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Ledger — Salon Payroll & Service Operations",
+  "description": "Salon staff service logging, accountant verification with audit trails, automated commission payroll, and executive revenue analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
